@@ -1,0 +1,63 @@
+body {
+    font-family: basketville;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #a57aeb;
+    color:#ffff;
+    padding: 7px;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+h2 {
+    font-size: 28px;
+}
+
+/* Target the h2 elements inside the main content area */
+main h2 {
+    /* 1. Make the text smaller */
+    font-size: 1.5rem; /* Decrease from the default h2 size */
+
+    /* 2. Make them closer together */
+    /* By default, h2 elements have top and bottom margin (spacing).
+       We'll drastically reduce it to bring the lines closer. */
+    margin: 5px 0; /* 5px margin above and below, 0 margin on sides */
+}
+
+nav ul {
+  list-style-type:none;
+  margin: 20;
+  padding: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+nav a {
+    text-decoration:none;
+    color: #ffff;
+    font-size: 16.5px;
+}
+
+main {
+    padding: 20px;  
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #f0f0f0;
+}
